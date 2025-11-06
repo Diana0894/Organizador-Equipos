@@ -31,13 +31,25 @@ export default class Cl_vTorneo extends Cl_vGeneral {
   }
   agregarEquipo() {
     let nombreEquipo = prompt("Ingrese el nombre del equipo:");
-    if (!nombreEquipo) return;
+    if (!nombreEquipo) { // Si es null o cadena vacía
+      alert("Nombre de equipo no puede estar vacío."); 
+      return;
+    }
     let licencia1 = prompt("Ingrese la licencia 1:");
-    if (!licencia1) return;
+    if (!licencia1) {
+      alert("Licencia 1 no puede estar vacía.");
+      return;
+    }
     let licencia2 = prompt("Ingrese la licencia 2:");
-    if (!licencia2) return;
+    if (!licencia2) {
+      alert("Licencia 2 no puede estar vacía.");
+      return;
+    }
     let licencia3 = prompt("Ingrese la licencia 3:");
-    if (!licencia3) return;
+    if (!licencia3) {
+      alert("Licencia 3 no puede estar vacía.");
+      return;
+    }
     let licencia4 = prompt("Ingrese la licencia 4 (opcional):");
     let licencia5 = prompt("Ingrese la licencia 5 (opcional):");
     this.controlador!.agregarEquipo({
